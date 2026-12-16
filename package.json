@@ -1,0 +1,39 @@
+{
+  "name": "pulpe",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "art": "node scripts/art.mjs && python3 scripts/finish.py",
+    "models": "blender -b -t 5 --python-exit-code 1 -P scripts/model.py",
+    "assets": "npm run art && npm run models -- -- render && npm run splash && npm run lineup",
+    "test": "node scripts/test.mjs",
+    "splash": "blender -b -t 5 --python-exit-code 1 -P scripts/splash.py",
+    "lineup": "node scripts/lineup.mjs",
+    "test:studio": "node scripts/check-studio.mjs && node scripts/studio-strip.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "@fontsource/anton": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "lucide-react": "^1.91.0",
+    "next": "^16.5.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "opentype.js": "^1.3.4",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "sharp": "^0.35.6",
+    "typescript": "^5.9.3"
+  }
+}

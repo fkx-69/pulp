@@ -1,0 +1,46 @@
+[
+  {
+    "id": "peche",
+    "name": "Pêche Blanche",
+    "price": 350,
+    "can": "#ffeb00",
+    "description": "Douce, veloutée, gorgée de soleil. Toute la pêche blanche dans un jus sans sucres ajoutés.",
+    "ingredients": "100 % pêche blanche pressée",
+    "energy": 44,
+    "sugars": "9,2",
+    "note": "Doux et velouté"
+  },
+  {
+    "id": "orange",
+    "name": "Orange Sanguine",
+    "price": 320,
+    "can": "#ff651a",
+    "description": "Vive, intense, un brin acidulée. Toute l’orange sanguine dans un jus sans sucres ajoutés.",
+    "ingredients": "100 % orange sanguine pressée",
+    "energy": 43,
+    "sugars": "8,6",
+    "note": "Vif et acidulé"
+  },
+  {
+    "id": "fraise",
+    "name": "Fraise Gariguette",
+    "price": 380,
+    "can": "#ff69af",
+    "description": "Juteuse et parfumée. Toute la fraise gariguette dans un jus sans sucres ajoutés.",
+    "ingredients": "100 % fraise gariguette pressée",
+    "energy": 37,
+    "sugars": "6,7",
+    "note": "Parfumé et gourmand"
+  },
+  {
+    "id": "poire",
+    "name": "Poire Williams",
+    "price": 350,
+    "can": "#acf817",
+    "description": "Fondante et délicatement miellée. Toute la poire Williams dans un jus sans sucres ajoutés.",
+    "ingredients": "100 % poire Williams pressée",
+    "energy": 48,
+    "sugars": "10,1",
+    "note": "Rond et miellé"
+  }
+]
